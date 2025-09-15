@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.tar
+*.7z
+*.iso
+*.log
+*.db

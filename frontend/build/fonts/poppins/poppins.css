@@ -1,0 +1,31 @@
+/* public/fonts/poppins/poppins.css */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+   src: url('/fonts/poppins/poppins-devanagari-400-normal.woff2') format('woff2'),
+       url('/fonts/poppins/poppins-devanagari-400-normal.woff') format('woff');
+}
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+   src: url('/fonts/poppins/poppins-devanagari-500-normal.woff2') format('woff2'),
+       url('/fonts/poppins/poppins-devanagari-500-normal.woff') format('woff');
+}
+
+/* @font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+ ;
+} */
+
+/* @font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('./poppins-v23-latin-700.woff2') format('woff2');
+} */

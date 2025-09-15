@@ -1,0 +1,56 @@
+  {
+    "name": "inventory-desktop-app",
+    "version": "1.0.0",
+    "description": "Offline Inventory Management Software",
+    "main": "main.js",
+    "scripts": {
+      "start": "electron .",
+      "build": "react-scripts build",
+      "pack": "electron-builder --dir",
+      "dist": "electron-builder",
+      "copy-build": "npm run build --prefix ../frontend && xcopy /E /I /Y ../frontend/build ./frontend/build"
+    },
+    "author": "Raghu Daksh",
+    "license": "ISC",
+    "devDependencies": {
+      "electron": "^37.2.3",
+      "electron-builder": "^24.13.3"
+    },
+    "build": {
+      "appId": "com.yourcompany.inventory",
+      "productName": "Inventory Management",
+      "directories": {
+        "buildResources": "assets",
+        "output": "dist"
+      },
+     "files": [
+        "main.js",
+        "frontend/build/**/*",
+        "preload.js"
+      ],
+      "extraResources": [
+        { "from": "mysql", "to": "mysql" },
+        { "from": "mysql/share/charsets", "to": "mysql/share/charsets" },
+        { "from": "dist-server", "to": "dist-server" }
+      ],
+      "asarUnpack": [
+        "mysql/bin/**/*",
+        "mysql/lib/**/*",
+        "mysql/share/**/*"
+      ],
+       "asar": true,
+       "compression": "maximum",
+      "win": {
+        "target": "nsis"
+      },
+      "nsis": {
+        "oneClick": false,
+        "perMachine": true,
+        "allowToChangeInstallationDirectory": true,
+        "createDesktopShortcut": true,
+        "createStartMenuShortcut": true,
+        "deleteAppDataOnUninstall": false,
+        "shortcutName": "Inventory Management"
+      }
+   }
+}
